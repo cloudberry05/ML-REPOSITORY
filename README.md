@@ -1,35 +1,37 @@
-# Titanic Data Analysis 🚢
+# Machine Learning Projects
 
-## About the Project
-This project focuses on Exploratory Data Analysis (EDA) of the Titanic dataset using Python.
+Welcome to my Machine Learning repository!
 
-The aim is to understand passenger information, clean the dataset, and identify patterns through data visualization.
+This repository contains my practical implementations and projects as I learn Machine Learning using Python.
 
-## Tools and Libraries Used
+## Projects
+
+### 1. Titanic Data Analysis
+- Exploratory Data Analysis (EDA)
+- Data cleaning and preprocessing
+- Data visualization
+- Understanding passenger survival patterns
+
+### 2. Linear Regression
+- Introduction to supervised learning
+- Understanding linear regression
+- Model training and prediction
+- Evaluating model performance
+
+## Technologies Used
 - Python
+- Jupyter Notebook
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
-- Jupyter Notebook
+- Scikit-learn
 
-## Data Cleaning
-- Checked missing values.
-- Filled missing Age values using the median.
-- Filled missing Embarked values using the mode.
-- Removed the Cabin column because it contained too many missing values.
-- Checked for duplicate records.
+## Learning Goals
+- Strengthen Python programming skills
+- Understand Machine Learning concepts
+- Build practical projects
+- Explore different ML algorithms
 
-## Visualizations
-The project includes:
-1. Survival Count
-2. Gender Distribution
-3. Age Distribution
-4. Survival by Gender
-5. Correlation Heatmap
-
-## Conclusion
-This project helped me understand data cleaning and exploratory data analysis using Python. The visualizations helped identify patterns and relationships in the Titanic passenger dataset.
-
-## Dataset
-The dataset is available on [Kaggle - Titanic Competition](https://www.kaggle.com/competitions/titanic/data).
+## About
+This repository is a collection of my Machine Learning learning journey. More projects and implementations will be added as I progress.
